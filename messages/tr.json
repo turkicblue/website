@@ -416,5 +416,172 @@
     "text": "Bu sayfa gösterilemedi. Yeniden deneyin ya da ana sayfaya dönün.",
     "retry": "Yeniden dene",
     "home": "Ana sayfaya dönün"
+  },
+  "Palace": {
+    "label": "Araştırma",
+    "title": "Bilge Kağan Sarayı",
+    "metaTitle": "Bilge Kağan Sarayı: Moğolistan'da Türk tarihinin on durağı",
+    "lede": "Orhun yazıtlarından uzaydan görülen Moğolistan'a uzanan, Türk tarihinin yaşandığı on yeri gezdiren etkileşimli bir yolculuk.",
+    "metaDescription": "Bilge Kağan'ın Orhun yazıtlarında başlayın, sonra NASA'nın uydu haritasında Moğolistan'ın üstünden uçarak Türk tarihinin on durağına gidin: Altay, Bugut, Köşö Tsaydam, Ordu-Balık ve daha fazlası.",
+    "start": "Yolculuğa başla",
+    "startNote": "Sesli, üç boyutlu ve İngilizce bir sahne. Fare ve klavyeyle ya da telefonda çalışır.",
+    "fullscreen": "Tam ekran aç",
+    "frameTitle": "Bilge Kağan Sarayı: etkileşimli 3B sahne ve Moğolistan uydu haritası",
+    "posterAlt": "On yerin listesi ve numaralı iğnelerle Moğolistan'ın uydu haritası",
+    "aboutTitle": "Bu sayfa hakkında",
+    "about": [
+      "Bilge Kağan (Bilga Kağan olarak da yazılır) 8. yüzyılın başında İkinci Türk Kağanlığı'nı yönetti. Orhun Vadisi'nde onun ve kardeşi Kül Tigin'in anısına dikilen taş yazıtlar, bir Türk dilinde yazılmış en eski ve en uzun metinlerden bazılarını taşır.",
+      "Bu sayfa o dünyaya etkileşimli bir kapıdır. Gece, Eski Türk runik harfleriyle oyulmuş bir granit yazıtın yanında başlar, yerin altından Moğolistan'ın uydu haritasına düşer ve sizi Altay'ın buzullarından Gobi'nin kum tepelerine kadar on yere götürür."
+    ],
+    "howTitle": "Nasıl kullanılır",
+    "how": [
+      "Bozkırda etrafa bakmak için fareyi oynatın, telefonda sürükleyin. Başlamak için tıklayın ya da dokunun.",
+      "Haritada yukarı ve aşağı ok tuşlarıyla, tıklayarak ya da dokunarak bir yer seçin; oraya uçmak için Enter'a basın.",
+      "Sağ ve sol oklar yerler arasında geçiş yapar. Esc ya da × listeye döndürür. M sesi açar ve kapatır."
+    ],
+    "factsTitle": "Bir bakışta",
+    "facts": [
+      {
+        "label": "Yerler",
+        "value": "Moğolistan'da on yer"
+      },
+      {
+        "label": "Uydu görüntüleri",
+        "value": "NASA GIBS: Blue Marble ve Harmonized Landsat Sentinel-2 (2024–25)"
+      },
+      {
+        "label": "Fotoğraflar",
+        "value": "Wikimedia Commons, serbest lisanslar"
+      },
+      {
+        "label": "Sahnenin dili",
+        "value": "İngilizce"
+      },
+      {
+        "label": "Ses",
+        "value": "Var; ilk tıklama ya da dokunuştan sonra başlar"
+      }
+    ],
+    "placesTitle": "Moğolistan'da on yer",
+    "placesLede": "Haritadaki yerler, batıdan doğuya, sonra güneye doğru. Her birinin koordinatları, kısa bir metni ve bir fotoğrafı var.",
+    "coordinates": "Koordinatlar",
+    "photoBy": "Fotoğraf",
+    "publicDomain": "kamu malı",
+    "places": {
+      "altai": {
+        "name": "Altay Tavan Bogd",
+        "tag": "Türklerin yolculuğunun başladığı yer",
+        "kicker": "Bayan-Ölgii · Altay Dağları",
+        "text": "Moğolistan'ın uzak batısı Altay'a doğru yükselir: buzullar, buz tarlaları ve Tavan Bogd'a adını veren, \"Beş Aziz\" anlamına gelen beş beyaz zirve. Çin kaynakları ilk Türkleri bu dağlarda, Çinlilerin \"Altın Dağ\" dediği Altay'da gösterir; Rouran (Juan-juan) hâkimleri için demir işleyen bu topluluğun başındaki Bumin Kağan onlara karşı ayaklandı ve 552'de Birinci Türk Kağanlığı'nı kurdu.",
+        "photoAlt": "Bir buzulun üstünde yükselen Tavan Bogd dağ kütlesi; vadide develerle ilerleyen atlılar",
+        "photoCap": "Tavan Bogd ve buzulu"
+      },
+      "olgii": {
+        "name": "Ölgii",
+        "tag": "Kazak kartalcılar",
+        "kicker": "Bayan-Ölgii İli",
+        "text": "Ölgii, Moğolistan'ın en batıdaki ili ve Kazakların çoğunlukta olduğu tek il olan Bayan-Ölgii'nin merkezi. Kazak Türkçesi konuşan aileler burada hâlâ at üstünde altın kartallarla tilki avlıyor; bu beceri anneden babadan çocuğa geçiyor ve her sonbahar Altın Kartal Festivali'nde kutlanıyor.",
+        "photoAlt": "Tilki kürkü şapkalı, kolunda altın kartal taşıyan bir Kazak kartalcı",
+        "photoCap": "Ölgii'de bir Kazak kartalcı"
+      },
+      "khovsgol": {
+        "name": "Hövsgöl Gölü",
+        "tag": "Ana Deniz",
+        "kicker": "Hövsgöl İli",
+        "text": "Hövsgöl, hacim bakımından Moğolistan'ın en büyük tatlı su gölü; yaklaşık 136 km uzunluğunda ve 262 m'ye kadar derin. Moğollar ona Ana Deniz der. Gölün kuzeybatısındaki karlı taygada, Türk dillerinden birini konuşan küçük bir ren geyiği çobanı topluluğu olan Dukhalar yaşar.",
+        "photoAlt": "Hövsgöl Gölü'nün üstünde bulutlar ve ormanlık kıyı",
+        "photoCap": "Hövsgöl Gölü'nün üstünde bulutlar"
+      },
+      "bugut": {
+        "name": "Bugut",
+        "tag": "Bir kağanın dikili taşı, MS 584",
+        "kicker": "Ih-Tamir · Arhangay İli",
+        "text": "MS 584'te Birinci Türk Kağanlığı'nın dördüncü hükümdarı Taspar Kağan için dikilen Bugut yazıtı, Göktürk devletinin en eski anıtları arasındadır. Yazıt, Türk sarayında kâtiplik yapan İpek Yolu tüccarlarının dili Soğdca ile yazılmış; ayrıca Brahmi yazılı bir metin de taşır.",
+        "photoAlt": "Bir tapınağın önünde kaplumbağa biçimli kaideye oturan Bugut dikili taşı",
+        "photoCap": "Bugut dikili taşı"
+      },
+      "khoshoo": {
+        "name": "Köşö Tsaydam",
+        "tag": "Orhun Yazıtları",
+        "kicker": "Orhun Vadisi · UNESCO Dünya Mirası",
+        "text": "732 ve 735'te burada dikilen iki taş yazıt, İkinci Türk Kağanlığı'nın kardeşleri Kül Tigin ile Bilge Kağan'ı anar. Eski Türk runik harfleriyle ve Çince yazılmış uzun metinleri, bir Türk dilinde yazılmış en eski ve en uzun metinler arasındadır. Nikolay Yadrintsev onları 1889'da buldu, Danimarkalı bilgin Vilhelm Thomsen 1893'te yazıyı çözdü.",
+        "photoAlt": "Kül Tigin anıtına kazınmış Eski Türk runik harfleri",
+        "photoCap": "Kül Tigin anıtındaki Eski Türk harfleri"
+      },
+      "ordu": {
+        "name": "Ordu-Balık",
+        "tag": "Uygur Kağanlığı'nın başkenti",
+        "kicker": "Har Balgas · Orhun Vadisi",
+        "text": "Ordu-Balık, \"ordu şehri\", Göktürklerden bozkırı devralan Türk devleti Uygur Kağanlığı'nın (744–840) başkentiydi. Surları hâlâ otların arasından yükselir; Moğolcada Har Balgas, \"Kara Harabeler\" diye anılır. Yenisey Kırgızları şehri 840'ta yağmaladı ve kağanlık yıkıldı.",
+        "photoAlt": "Orhun Vadisi'nde Ordu-Balık'ın otla kaplı toprak surları",
+        "photoCap": "Orhun Vadisi'nde Ordu-Balık"
+      },
+      "noin": {
+        "name": "Noin-Ula",
+        "tag": "Hun hükümdar mezarları",
+        "kicker": "Selenga tepeleri · Töv İli",
+        "text": "Selenga Nehri kıyısındaki ormanlık tepelerde, Pyotr Kozlov'un keşif ekibinin 1924–25'te açtığı, Hun (Xiongnu) soylularına ait 200'den fazla höyük bulunur. Mezarlardan biri, MS 13'te ölen hükümdar Wuzhuliu'ya aittir. Çoğu bugün Hermitage Müzesi'nde olan işlemeli keçeler ve ipekler, bozkır ticaretinin ne kadar uzağa uzandığını gösterir. Hunların bir Türk dili konuşup konuşmadığı hâlâ tartışmalıdır.",
+        "photoAlt": "Atlıları ve figürleri gösteren, bir Noin-Ula mezarından çıkan işlemeli kumaş",
+        "photoCap": "Noin-Ula'dan işlemeli bir duvar halısı"
+      },
+      "tonyukuk": {
+        "name": "Tonyukuk",
+        "tag": "Bir devlet adamının kendi sözleri",
+        "kicker": "Bain Tsokto · Nalaikh, Ulan Batur",
+        "text": "Ulan Batur'un doğusundaki Bain Tsokto'da, yazıya geçmiş en eski Türkçe metinler arasında olan ve Orhun yazıtlarından birkaç yıl önce dikilen Tonyukuk yazıtları durur. Üç kağana danışmanlık eden Tonyukuk anıtının metnini kendisi yazmıştır; Türklerin 682'de Tang egemenliğinden nasıl kurtulduğunu ve kağanlığı nasıl yeniden kurduğunu anlatır.",
+        "photoAlt": "Bozkırda zincirli bir çitin içinde duran Tonyukuk dikili taşı",
+        "photoCap": "Tonyukuk anıtı"
+      },
+      "burkhan": {
+        "name": "Burkan Kaldun",
+        "tag": "Kutsal dağ",
+        "kicker": "Hentii Dağları · UNESCO Dünya Mirası",
+        "text": "Hentii Dağları'ndaki Burkan Kaldun, Moğolistan'ın en kutsal dağı sayılır ve 2015'te UNESCO Dünya Mirası Listesi'ne alındı. Moğolların Gizli Tarihi'ne göre genç Temüçin, yani gelecekteki Cengiz Han, yamaçlarına sığındı ve dağa şükretti; gelenek dağı onun doğumu ve mezarıyla da ilişkilendirir.",
+        "photoAlt": "Karla kaplı Hentii Dağları'nda Burkan Kaldun",
+        "photoCap": "Kışın Burkan Kaldun"
+      },
+      "gobi": {
+        "name": "Hongoryn Els",
+        "tag": "Şarkı söyleyen kum tepeleri",
+        "kicker": "Gobi Gurvansaihan Millî Parkı",
+        "text": "Duut Mankhan, yani \"Şarkı Söyleyen Kumlar\" da denen Hongoryn Els, Gobi Gurvansaihan Millî Parkı'nda yaklaşık 965 kilometrekarelik bir alana yayılır: yüksek dağların eteğinde yaklaşık 100 km uzunluğunda, 300 m'ye kadar yükselen bir kum tepeleri kuşağı. Kum kayıp aktığında derin, yankılı bir ses çıkarır.",
+        "photoAlt": "Gobi dağlarının altında Hongoryn Els'in altın rengi kum tepeleri",
+        "photoCap": "Hongoryn Els kum tepeleri"
+      }
+    },
+    "faqTitle": "Sorular",
+    "faq": [
+      {
+        "q": "Bilge Kağan Sarayı sayfası nedir?",
+        "a": "Turkic Blue Vakfı'nın etkileşimli bir sahnesi: Eski Türk runik harfleriyle yazılı bir yazıtın gece görüntüsü, Moğolistan'ın uydu haritasına düşüş ve açılabilen, her biri koordinat, kısa bir metin ve fotoğraf içeren Türk tarihinin on durağı."
+      },
+      {
+        "q": "Bilge Kağan kimdir?",
+        "a": "Bilge Kağan (Bilga Kağan), 8. yüzyılın başında İkinci Türk Kağanlığı'nı yönetti ve Kül Tigin'in kardeşiydi. Anısına 735'te Köşö Tsaydam'da dikilen yazıt, Orhun yazıtlarından birini taşır."
+      },
+      {
+        "q": "Orhun yazıtları nerede?",
+        "a": "Moğolistan'daki Orhun Vadisi'nde, Köşö Tsaydam'da, yaklaşık 47,56° K, 102,84° D konumunda. Vadi, \"Orhun Vadisi Kültürel Peyzajı\" adıyla UNESCO Dünya Mirası Listesi'nde."
+      },
+      {
+        "q": "Orhun yazıtları nasıl çözüldü?",
+        "a": "Nikolay Yadrintsev yazıtları 1889'da buldu. Danimarkalı bilgin Vilhelm Thomsen Eski Türk yazısını 1893'te çözdü."
+      },
+      {
+        "q": "Hangi on yeri gezebilirim?",
+        "a": "Altay Tavan Bogd, Ölgii, Hövsgöl Gölü, Bugut, Köşö Tsaydam, Ordu-Balık, Noin-Ula, Tonyukuk, Burkan Kaldun ve Hongoryn Els."
+      },
+      {
+        "q": "Uydu görüntüleri ve fotoğraflar nereden geliyor?",
+        "a": "Haritalar NASA'nın Global Imagery Browse Services hizmetinden: Moğolistan'ın tamamı için Blue Marble katmanı, her yer için 2024–25 tarihli Harmonized Landsat Sentinel-2 görüntüleri (değiştirilmiş Copernicus Sentinel verisi içerir). Fotoğraflar Wikimedia Commons'taki serbest dosyalardır; her birinin altında yazarı belirtilir."
+      },
+      {
+        "q": "Telefonda çalışır mı, sesi var mı?",
+        "a": "Evet. WebGL destekleyen bir tarayıcı gerekir. Ses ilk dokunuş ya da tıklamadan sonra başlar; hoparlör düğmesi ya da M tuşuyla kapatılabilir."
+      }
+    ],
+    "sourcesTitle": "Kaynaklar ve teşekkürler",
+    "sources": "Uydu görüntüleri: NASA EOSDIS'in parçası olan NASA Global Imagery Browse Services (GIBS). HLS, değiştirilmiş Copernicus Sentinel verisi içerir (2024–25). Metinler Vikipedi'ye ve temel kaynaklara dayanır. Her fotoğrafın yazarı ve lisansı belirtilmiştir; tam liste aşağıdaki bağlantıdadır.",
+    "fullCredits": "Tam teşekkür listesi"
   }
 }

@@ -1,4 +1,5 @@
 import english from "../../../messages/en.json";
+import { PALACE_PATH, PALACE_PLACES } from "@/content/palace";
 import { PROJECTS } from "@/content/projects";
 import { localeInfo, translatedLocales } from "@/i18n/locales";
 import { CONTACT_EMAIL, CONTENT_LICENSE_URL, FOUNDING_YEAR, SITE_NAME, SITE_URL, absoluteUrl, withoutPlaceholders } from "@/lib/site";
@@ -53,6 +54,7 @@ ${clean(m.Governance.lede)} ${m.Governance.text}
 - [Projects](${absoluteUrl("en", "/projects")}): ${m.Projects.lede}
 - [Governance](${absoluteUrl("en", "/governance")}): ${clean(m.Governance.lede)}
 - [Get involved](${absoluteUrl("en", "/get-involved")}): ${m.Involved.lede}
+- [${m.Palace.title}](${absoluteUrl("en", PALACE_PATH)}): ${m.Palace.lede}
 - [Privacy and legal notice](${absoluteUrl("en", "/legal")})
 
 ## Questions
@@ -60,6 +62,17 @@ ${clean(m.Governance.lede)} ${m.Governance.text}
 ${faq(m.About.faq)}
 
 ${faq(m.Governance.faq)}
+
+## ${m.Palace.title}
+
+${m.Palace.about.join(" ")}
+
+${PALACE_PLACES.map((p) => {
+    const place = m.Palace.places[p.id];
+    return `- ${place.name} (${p.lat.toFixed(2)} N, ${p.lon.toFixed(2)} E): ${place.text}`;
+  }).join("\n")}
+
+${faq(m.Palace.faq)}
 
 ## Optional
 

@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     PAGE_PATHS.map((path) => ({
       url: absoluteUrl(locale, path),
       changeFrequency: "monthly" as const,
-      priority: path === "" ? 1 : path.startsWith("/projects") ? 0.8 : path === "/legal" ? 0.3 : 0.6,
+      priority: path === "" ? 1 : path.startsWith("/projects") || path.startsWith("/research") ? 0.8 : path === "/legal" ? 0.3 : 0.6,
       alternates: { languages: alternates(locale, path)?.languages as Record<string, string> },
     })),
   );

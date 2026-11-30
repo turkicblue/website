@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { getTranslations } from "next-intl/server";
 import { ImageResponse } from "next/og";
+import { PALACE_PATH } from "@/content/palace";
 import { projectBySlug } from "@/content/projects";
 import { SITE_URL } from "./site";
 
@@ -14,6 +15,7 @@ export async function ogContent(locale: string, path: string): Promise<{ title: 
   const t = await getTranslations({ locale });
   const project = path.startsWith("/projects/") ? projectBySlug(path.slice("/projects/".length)) : undefined;
   if (project) return { title: t(`Projects.items.${project.slug}.name`), kicker: `${t("Nav.projects")} · ${t(`Projects.status.${project.status}`)}` };
+  if (path === PALACE_PATH) return { title: t("Palace.title"), kicker: t("Palace.label") };
   const titles: Record<string, string> = {
     "": t("Sky.title"),
     "/about": t("About.title"),

@@ -29,7 +29,11 @@ site to `out/`, published on GitHub Pages by `.github/workflows/pages.yml` (see 
   (`out/404.html`) run `src/lib/language-redirect.ts`, which sends addresses without a language to the
   visitor's language. Route handlers and metadata routes need `dynamic = "force-static"`; dynamic
   segments need `generateStaticParams` and `dynamicParams = false`.
-- `src/content/`: the project list (slugs, status, links) and the kök word table. A project's status
+- `src/content/`: the project list (slugs, status, links), the kök word table and the Palace of Bilga Qaghan
+  page's places (`palace.ts`). That page (`/research/palace-of-bilga-qaghan/`) frames an interactive 3D scene
+  that is a static page in `public/experiences/palace-of-bilga-qaghan/` (noindex, self-hosted three.js and
+  fonts, NASA imagery and Commons photographs; credits in the page and in that folder's `CREDITS.md`). The
+  address without a language is a real page written by `src/app/research/`. A project's status
   row on its page comes from here, not from the messages.
 - `src/components/sky.tsx`: the home page's night sky. Stars gather into the Old Turkic "Kök Türük",
   then "Turkic Blue", then the shangyrak, one caption per shape. The runes are attested spellings from
