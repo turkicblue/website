@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { PALACE_PATH } from "@/content/palace";
 import { PROJECTS } from "@/content/projects";
 import { type AppLocale, contentLocale, localeInfo, translatedLocales } from "@/i18n/locales";
 
@@ -18,7 +19,7 @@ export const CONTENT_LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4
 export const mailto = (subject?: string) => `mailto:${CONTACT_EMAIL}${subject ? `?subject=${encodeURIComponent(subject)}` : ""}`;
 
 /** Every page, as a path after the language prefix: for the sitemap and llms.txt. */
-export const PAGE_PATHS = ["", "/about", "/projects", ...PROJECTS.map((p) => `/projects/${p.slug}`), "/governance", "/get-involved", "/legal"];
+export const PAGE_PATHS = ["", "/about", "/projects", ...PROJECTS.map((p) => `/projects/${p.slug}`), "/governance", "/get-involved", PALACE_PATH, "/legal"];
 
 /** "/about" in a language -> "https://turkicblue.org/en/about/" (pages end in a slash: trailingSlash). */
 export const absoluteUrl = (locale: string, path = "") => `${SITE_URL}/${locale}${path}/`;

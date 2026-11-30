@@ -1,3 +1,4 @@
+import { PALACE_SCENE } from "@/content/palace";
 import { type AppLocale, contentLocale, locales, translatedLocales } from "@/i18n/locales";
 import { CONTACT_EMAIL, FOUNDING_YEAR, SITE_NAME, SITE_URL, absoluteUrl, withoutPlaceholders } from "./site";
 
@@ -107,6 +108,64 @@ export function pageGraph({
             },
           ]
         : []),
+    ],
+  };
+}
+
+type PlaceInput = {
+  id: string;
+  name: string;
+  description: string;
+  lat: number;
+  lon: number;
+  image: { file: string; width: number; height: number; caption: string; author: string; licenceUrl: string; source: string };
+};
+
+/**
+ * A list of places with their coordinates, photographs and photograph licences, for the page of
+ * the interactive map. Places are Schema.org Place; photographs are ImageObject with a creator and
+ * licence, which lets search engines show them as licensable pictures.
+ */
+export function placesGraph({ locale, path, name, places }: { locale: AppLocale; path: string; name: string; places: PlaceInput[] }) {
+  const lang = contentLocale(locale);
+  const url = absoluteUrl(lang, path);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ItemList",
+        "@id": `${url}#places`,
+        name,
+        url: `${url}#places`,
+        inLanguage: lang,
+        isPartOf: { "@id": `${url}#webpage` },
+        numberOfItems: places.length,
+        itemListOrder: "https://schema.org/ItemListUnordered",
+        itemListElement: places.map((place, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          item: {
+            "@type": "Place",
+            "@id": `${url}#${place.id}`,
+            name: place.name,
+            description: place.description,
+            url: `${url}#${place.id}`,
+            geo: { "@type": "GeoCoordinates", latitude: place.lat, longitude: place.lon },
+            containedInPlace: { "@type": "Country", name: "Mongolia" },
+            image: {
+              "@type": "ImageObject",
+              contentUrl: `${SITE_URL}${PALACE_SCENE}img/${place.image.file}`,
+              width: place.image.width,
+              height: place.image.height,
+              caption: place.image.caption,
+              creator: { "@type": "Person", name: place.image.author },
+              license: place.image.licenceUrl,
+              acquireLicensePage: place.image.source,
+              creditText: `${place.image.author}, Wikimedia Commons`,
+            },
+          },
+        })),
+      },
     ],
   };
 }

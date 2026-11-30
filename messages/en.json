@@ -416,5 +416,172 @@
     "text": "This page couldn't be shown. Try again, or go to the home page.",
     "retry": "Try again",
     "home": "Go to the home page"
+  },
+  "Palace": {
+    "label": "Research",
+    "title": "Palace of Bilga Qaghan",
+    "metaTitle": "Palace of Bilga Qaghan: ten places of Turkic history in Mongolia",
+    "lede": "An interactive journey from the Orkhon inscriptions to Mongolia seen from space, with ten places where Turkic history happened.",
+    "metaDescription": "Start at the Orkhon inscriptions of Bilga Qaghan, then fly over a NASA satellite map of Mongolia to ten places of Turkic history: the Altai, Bugut, Khöshöö Tsaidam, Ordu-Baliq and more.",
+    "start": "Start the journey",
+    "startNote": "A 3D scene with sound, in English. It works with a mouse and keyboard or on a phone.",
+    "fullscreen": "Open full screen",
+    "frameTitle": "Palace of Bilga Qaghan: interactive 3D scene and satellite map of Mongolia",
+    "posterAlt": "Satellite map of Mongolia with a list of ten places and numbered pins",
+    "aboutTitle": "About this page",
+    "about": [
+      "Bilga Qaghan (also spelled Bilge Khagan) ruled the Second Turkic Khaganate in the early 8th century. The stone steles raised in memory of him and his brother Kül Tigin in the Orkhon Valley carry some of the oldest and longest texts written in a Turkic language.",
+      "This page is an interactive way into that world. It starts at night beside a granite stele carved with Old Turkic runes, drops through the ground to a satellite map of Mongolia, and lets you visit ten places, from the glaciers of the Altai to the dunes of the Gobi."
+    ],
+    "howTitle": "How to use it",
+    "how": [
+      "Move the mouse, or drag on a phone, to look around the steppe. Click or tap to begin.",
+      "On the map, choose a place with the up and down arrow keys, a click or a tap, and press Enter to fly there.",
+      "Left and right arrows move between places. Esc or the × returns to the list. M switches the sound on or off."
+    ],
+    "factsTitle": "At a glance",
+    "facts": [
+      {
+        "label": "Places",
+        "value": "Ten, in Mongolia"
+      },
+      {
+        "label": "Satellite imagery",
+        "value": "NASA GIBS: Blue Marble, and Harmonized Landsat Sentinel-2 (2024–25)"
+      },
+      {
+        "label": "Photographs",
+        "value": "Wikimedia Commons, free licences"
+      },
+      {
+        "label": "Language of the scene",
+        "value": "English"
+      },
+      {
+        "label": "Sound",
+        "value": "Yes; it starts after the first click or tap"
+      }
+    ],
+    "placesTitle": "Ten places in Mongolia",
+    "placesLede": "The places on the map, from west to east and then south. Each has its coordinates, a short text and a photograph.",
+    "coordinates": "Coordinates",
+    "photoBy": "Photograph",
+    "publicDomain": "public domain",
+    "places": {
+      "altai": {
+        "name": "Altai Tavan Bogd",
+        "tag": "Where the Türks began",
+        "kicker": "Bayan-Ölgii · Altai Mountains",
+        "text": "Mongolia's far west climbs into the Altai: glaciers, ice fields and five white summits that give Tavan Bogd its name, the Five Saints. Chinese chronicles place the early Türks in these mountains, which they called the Golden Mountain, working iron for their Rouran overlords until Bumin Khagan rose against them and founded the First Turkic Khaganate in 552.",
+        "photoAlt": "The Tavan Bogd massif above a glacier, with riders on camels in the valley",
+        "photoCap": "Tavan Bogd and its glacier"
+      },
+      "olgii": {
+        "name": "Ölgii",
+        "tag": "Kazakh eagle hunters",
+        "kicker": "Bayan-Ölgii Province",
+        "text": "Ölgii is the capital of Bayan-Ölgii, Mongolia's westernmost province and the only one with a Kazakh majority. Turkic-speaking Kazakh families here still hunt foxes with golden eagles from horseback, a skill handed down from parent to child and celebrated every autumn at the Golden Eagle Festival.",
+        "photoAlt": "A Kazakh eagle hunter in a fox-fur hat with a golden eagle on his arm",
+        "photoCap": "A Kazakh eagle hunter in Ölgii"
+      },
+      "khovsgol": {
+        "name": "Lake Khövsgöl",
+        "tag": "The Mother Sea",
+        "kicker": "Khövsgöl Province",
+        "text": "Khövsgöl is Mongolia's largest freshwater lake by volume, about 136 km long and up to 262 m deep, and Mongolians call it the Mother Sea. In the snowy taiga to the north-west live the Dukha, a small Turkic-speaking community of reindeer herders.",
+        "photoAlt": "Clouds over Lake Khövsgöl and its forested shore",
+        "photoCap": "Clouds over Lake Khövsgöl"
+      },
+      "bugut": {
+        "name": "Bugut",
+        "tag": "A khagan's stele, 584 CE",
+        "kicker": "Ikh-Tamir · Arkhangai Province",
+        "text": "Raised in 584 CE for Taspar Khagan, the fourth ruler of the First Turkic Khaganate, the Bugut stele is among the earliest monuments of the Göktürk state. Its inscription is in Sogdian, the language of the Silk Road traders whose scribes served the Turkic court, with Brahmi text as well.",
+        "photoAlt": "The Bugut stele on a tortoise-shaped base in front of a temple",
+        "photoCap": "The Bugut stele"
+      },
+      "khoshoo": {
+        "name": "Khöshöö Tsaidam",
+        "tag": "The Orkhon inscriptions",
+        "kicker": "Orkhon Valley · UNESCO World Heritage",
+        "text": "Two stone steles raised here in 732 and 735 CE honour the brothers Kül Tigin and Bilge Khagan of the Second Turkic Khaganate. Their long texts, in Old Turkic runes and in Chinese, are among the oldest and longest written in a Turkic language. Nikolay Yadrintsev found them in 1889, and the Danish scholar Vilhelm Thomsen deciphered the script in 1893.",
+        "photoAlt": "Old Turkic runes carved on the Kül Tigin monument",
+        "photoCap": "Old Turkic runes on the Kül Tigin monument"
+      },
+      "ordu": {
+        "name": "Ordu-Baliq",
+        "tag": "Capital of the Uyghur Khaganate",
+        "kicker": "Khar Balgas · Orkhon Valley",
+        "text": "Ordu-Baliq, the \"camp city\", was the capital of the Uyghur Khaganate (744–840), the Turkic empire that took over the steppe from the Göktürks. Its walls still rise from the grass, known in Mongolian as Khar Balgas, the Black Ruins. Yenisei Kyrgyz warriors sacked the city in 840, and the khaganate fell.",
+        "photoAlt": "The grassy earthworks of Ordu-Baliq in the Orkhon Valley",
+        "photoCap": "Ordu-Baliq in the Orkhon Valley"
+      },
+      "noin": {
+        "name": "Noin-Ula",
+        "tag": "Xiongnu royal tombs",
+        "kicker": "Selenge hills · Töv Province",
+        "text": "In forested hills by the Selenge River lie more than 200 burial mounds of the Xiongnu aristocracy, opened in 1924–25 by Pyotr Kozlov's expedition. One tomb is that of the ruler Wuzhuliu, who died in 13 CE. The embroidered felts and silks found here, now mostly in the Hermitage, show how far steppe trade reached. Whether the Xiongnu spoke a Turkic language is still debated.",
+        "photoAlt": "An embroidered textile from a Noin-Ula tomb showing riders and figures",
+        "photoCap": "An embroidered hanging from Noin-Ula"
+      },
+      "tonyukuk": {
+        "name": "Tonyukuk",
+        "tag": "A statesman's own words",
+        "kicker": "Bain Tsokto · Nalaikh, Ulaanbaatar",
+        "text": "At Bain Tsokto, east of today's Ulaanbaatar, stand the Tonyukuk inscriptions, among the oldest written Turkic and a few years older than the Orkhon steles. Tonyukuk, adviser to three khagans, composed his own memorial, telling how the Türks threw off Tang rule in 682 and rebuilt their khaganate.",
+        "photoAlt": "The Tonyukuk stele standing inside a chain fence on the steppe",
+        "photoCap": "The Tonyukuk monument"
+      },
+      "burkhan": {
+        "name": "Burkhan Khaldun",
+        "tag": "The sacred mountain",
+        "kicker": "Khentii Mountains · UNESCO World Heritage",
+        "text": "Burkhan Khaldun, in the Khentii Mountains, is considered the most sacred mountain in Mongolia and was inscribed on the UNESCO World Heritage List in 2015. According to The Secret History of the Mongols, the young Temüjin, the future Genghis Khan, took refuge on its slopes and gave thanks to the mountain; tradition links it with his birth and his tomb.",
+        "photoAlt": "Burkhan Khaldun in the snow-covered Khentii Mountains",
+        "photoCap": "Burkhan Khaldun in winter"
+      },
+      "gobi": {
+        "name": "Khongoryn Els",
+        "tag": "The singing dunes",
+        "kicker": "Gobi Gurvansaikhan National Park",
+        "text": "Khongoryn Els, also called Duut Mankhan, the Singing Sands, sprawls over some 965 square kilometres of the Gobi Gurvansaikhan National Park: a belt of dunes about 100 km long that climbs to as much as 300 m below the high mountains. When the sand shifts and slides, it makes a deep, resonant sound.",
+        "photoAlt": "Golden sand dunes of Khongoryn Els below the Gobi mountains",
+        "photoCap": "The dunes of Khongoryn Els"
+      }
+    },
+    "faqTitle": "Questions",
+    "faq": [
+      {
+        "q": "What is the Palace of Bilga Qaghan page?",
+        "a": "An interactive scene by Turkic Blue Foundation: a night view of a stele with Old Turkic runes, a fall to a satellite map of Mongolia, and ten places of Turkic history to open, each with coordinates, a short text and a photograph."
+      },
+      {
+        "q": "Who was Bilga Qaghan?",
+        "a": "Bilga Qaghan, also spelled Bilge Khagan, ruled the Second Turkic Khaganate in the early 8th century and was the brother of Kül Tigin. A stele raised in his memory at Khöshöö Tsaidam in 735 CE carries one of the Orkhon inscriptions."
+      },
+      {
+        "q": "Where are the Orkhon inscriptions?",
+        "a": "At Khöshöö Tsaidam in the Orkhon Valley, Mongolia, at about 47.56° N, 102.84° E. The valley is a UNESCO World Heritage Site, the Orkhon Valley Cultural Landscape."
+      },
+      {
+        "q": "How were the Orkhon inscriptions deciphered?",
+        "a": "Nikolay Yadrintsev found the steles in 1889. The Danish scholar Vilhelm Thomsen deciphered the Old Turkic script in 1893."
+      },
+      {
+        "q": "Which ten places can I visit?",
+        "a": "Altai Tavan Bogd, Ölgii, Lake Khövsgöl, Bugut, Khöshöö Tsaidam, Ordu-Baliq, Noin-Ula, Tonyukuk, Burkhan Khaldun and Khongoryn Els."
+      },
+      {
+        "q": "Where do the satellite images and photographs come from?",
+        "a": "The maps are imagery from NASA's Global Imagery Browse Services: the Blue Marble layer for Mongolia as a whole, and Harmonized Landsat Sentinel-2 scenes from 2024–25 (contains modified Copernicus Sentinel data) for each place. The photographs are free files from Wikimedia Commons, credited under each one."
+      },
+      {
+        "q": "Does it work on a phone, and does it have sound?",
+        "a": "Yes. It needs a browser with WebGL. Sound starts after the first tap or click and can be switched off with the speaker button or the M key."
+      }
+    ],
+    "sourcesTitle": "Sources and credits",
+    "sources": "Satellite imagery: NASA Global Imagery Browse Services (GIBS), part of NASA EOSDIS. HLS contains modified Copernicus Sentinel data (2024–25). The texts follow Wikipedia and standard references. Each photograph is credited with its author and licence; the full list is linked below.",
+    "fullCredits": "Full list of credits"
   }
 }

@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { PALACE_PATH } from "@/content/palace";
 import { PROJECTS } from "@/content/projects";
 import { Link } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./language-switcher";
@@ -11,6 +12,7 @@ export async function SiteFooter() {
   const nav = await getTranslations("Nav");
   const tp = await getTranslations("Projects.items");
   const brand = await getTranslations("Brand");
+  const palace = await getTranslations("Palace");
   const heading = "mb-3 text-[13px] font-semibold text-star";
   const link = "text-mist no-underline hover:text-star";
   return (
@@ -33,6 +35,7 @@ export async function SiteFooter() {
               <li><Link className={link} href="/governance">{nav("governance")}</Link></li>
               <li><Link className={link} href="/about#name">{t("ourName")}</Link></li>
               <li><Link className={link} href="/get-involved">{nav("getInvolved")}</Link></li>
+              <li><Link className={link} href={PALACE_PATH}>{palace("title")}</Link></li>
             </ul>
           </div>
           <div>
